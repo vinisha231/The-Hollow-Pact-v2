@@ -3,6 +3,7 @@ using UnityEngine.AI;
 using System.Collections;
 using HollowPact.Core;
 using HollowPact.Audio;
+using HollowPact.Combat;
 
 namespace HollowPact.Companion
 {
@@ -131,11 +132,11 @@ namespace HollowPact.Companion
         void PerformAttack()
         {
             _animator?.SetTrigger(AttackHash);
-            _barkPlayer?.PlayBark(BarkType.Attack);
+            _barkPlayer?.PlayBark(BarkPlayer.BarkType.Attack);
 
-            // Deal damage
-            var health = _currentTarget.GetComponent<EnemyHealth>();
-            if (health != null) health.TakeDamage(attackDamage);
+            // Deal damage to enemy (EnemyBase lives in HollowPact.Combat)
+            var enemy = _currentTarget.GetComponent<EnemyBase>();
+            enemy?.TakeDamage(attackDamage);
         }
 
         // ── Trust Reactions ───────────────────────────────────────────────
@@ -154,14 +155,14 @@ namespace HollowPact.Companion
         IEnumerator DelayedBetrayalDialogue()
         {
             yield return new WaitForSeconds(2f);
-            _barkPlayer?.PlayBark(BarkType.Betrayal);
+            _barkPlayer?.PlayBark(BarkPlayer.BarkType.Betrayal);
         }
 
         public void TakeDamage(float dmg)
         {
             health = Mathf.Max(0, health - dmg);
             _animator?.SetTrigger(HurtHash);
-            _barkPlayer?.PlayBark(BarkType.Hurt);
+            _barkPlayer?.PlayBark(BarkPlayer.BarkType.Hurt);
         }
 
         /// <summary>Called by CompanionSpawner to inject runtime personality asset.</summary>
