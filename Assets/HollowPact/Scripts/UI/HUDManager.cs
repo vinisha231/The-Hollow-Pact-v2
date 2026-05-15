@@ -172,6 +172,13 @@ namespace HollowPact.UI
             if (promptPanel) promptPanel.blocksRaycasts = false;
         }
 
+        // ── Betrayal Banner ──────────────────────────────────────────────────
+        public void ShowBetrayalBanner(string companionName)
+        {
+            ShowSubtitle($"⚠ {companionName} has betrayed you!", 6f);
+            vignetteTarget = 0.85f;          // hard vignette flash
+        }
+
         // ── Game Over ────────────────────────────────────────────────────────
         void OnPlayerDied() => GameManager.Instance?.SetPhase(GamePhase.GameOver);
 
