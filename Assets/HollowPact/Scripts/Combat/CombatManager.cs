@@ -29,8 +29,8 @@ namespace HollowPact.Combat
 
         void Start()
         {
-            betrayalSystem ??= FindFirstObjectByType<BetrayalSystem>();
-            companion      ??= FindFirstObjectByType<CompanionController>();
+            betrayalSystem ??= FindAnyObjectByType<BetrayalSystem>();
+            companion      ??= FindAnyObjectByType<CompanionController>();
         }
 
         public void StartEncounter()
