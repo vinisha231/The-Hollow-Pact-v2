@@ -1,0 +1,28 @@
+{
+  "companionId": "brann_ironveil",
+  "displayName": "Brann Ironveil",
+  "archetype": "disgraced_knight",
+  "personality": {
+    "warmth": 55,
+    "ambition": 70,
+    "honesty": 60,
+    "courage": 85,
+    "deceptionTolerance": 45,
+    "loyaltyThreshold": 30
+  },
+  "hiddenAgenda": {
+    "id": "recover_stolen_banner",
+    "description": "Recover the Ironveil family banner from Lord Varek's vault before the player reaches it.",
+    "successCondition": "banner_recovered_before_player",
+    "failureCondition": "player_opens_vault_first"
+  },
+  "backstory": "A knight stripped of rank after refusing to execute prisoners on his lord's order. He wanders seeking purpose — and his family's honour.",
+  "speechPatterns": [
+    "I've seen men die for less.",
+    "Don't mistake my silence for agreement.",
+    "Every sword has a memory. This one remembers blood."
+  ],
+  "taboos": ["his_disgrace", "lord_varek", "the_executions"],
+  "startingTrust": 55,
+  "betrayalThreshold": 28
+}

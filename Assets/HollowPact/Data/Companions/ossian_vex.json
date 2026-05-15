@@ -1,0 +1,28 @@
+{
+  "companionId": "ossian_vex",
+  "displayName": "Ossian Vex",
+  "archetype": "reformed_assassin",
+  "personality": {
+    "warmth": 30,
+    "ambition": 90,
+    "honesty": 35,
+    "courage": 75,
+    "deceptionTolerance": 85,
+    "loyaltyThreshold": 15
+  },
+  "hiddenAgenda": {
+    "id": "pale_compass_acquisition",
+    "description": "Locate the Pale Compass relic before the player and sell it to the highest bidder.",
+    "successCondition": "pale_compass_sold",
+    "failureCondition": "player_holds_pale_compass_at_endgame"
+  },
+  "backstory": "Three names retired, one face left. Ossian took the job with your party because the Pale Compass is somewhere in these ruins — and he intends to find it first.",
+  "speechPatterns": [
+    "I don't explain myself. You'll understand later — or you won't.",
+    "Loyalty is a transaction. Let's keep ours honest.",
+    "You remind me of the last mark who trusted me."
+  ],
+  "taboos": ["his_contracts", "the_pale_compass", "guild_membership"],
+  "startingTrust": 40,
+  "betrayalThreshold": 18
+}

@@ -1,0 +1,28 @@
+{
+  "companionId": "lyra_nightwhisper",
+  "displayName": "Lyra Nightwhisper",
+  "archetype": "forest_witch",
+  "personality": {
+    "warmth": 40,
+    "ambition": 65,
+    "honesty": 50,
+    "courage": 60,
+    "deceptionTolerance": 70,
+    "loyaltyThreshold": 20
+  },
+  "hiddenAgenda": {
+    "id": "protect_thornwood",
+    "description": "Ensure no player action opens the Thornwood seal. Will sabotage the quest path if it endangers the forest.",
+    "successCondition": "thornwood_seal_intact_endgame",
+    "failureCondition": "seal_broken"
+  },
+  "backstory": "Bound to the Thornwood by a pact made before her birth. She aids travellers as cover — her true allegiance is to roots and rain.",
+  "speechPatterns": [
+    "The forest listens. Be careful what you say near trees.",
+    "I've bargained with things that don't have names.",
+    "Ask me again in winter."
+  ],
+  "taboos": ["the_thornwood_pact", "her_age", "the_burned_grove"],
+  "startingTrust": 45,
+  "betrayalThreshold": 22
+}
