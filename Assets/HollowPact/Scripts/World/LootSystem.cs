@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using HollowPact.Companion;
+using HollowPact.Core;
 
 namespace HollowPact.World
 {
