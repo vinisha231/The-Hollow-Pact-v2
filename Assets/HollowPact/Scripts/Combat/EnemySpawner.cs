@@ -20,7 +20,6 @@ namespace HollowPact.Combat
         [SerializeField] EnemyWave[] waves;
         [SerializeField] CombatManager combatManager;
 
-        int currentWave = 0;
         int aliveEnemies = 0;
 
         public void BeginSpawning() => StartCoroutine(SpawnAllWaves());
@@ -29,6 +28,7 @@ namespace HollowPact.Combat
         {
             for (int w = 0; w < waves.Length; w++)
             {
+                Debug.Log($"[EnemySpawner] Wave {w + 1}/{waves.Length}");
                 yield return new WaitForSeconds(waves[w].delayBeforeWave);
                 yield return StartCoroutine(SpawnWave(waves[w]));
 
